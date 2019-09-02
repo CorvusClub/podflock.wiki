@@ -19,5 +19,6 @@
 # Nice to have
 - Playback rate controls
 - Privacy controls: turn off sharing for the whole app, turn off sharing for a specific podcast
-
+- Control auto downloads on a per-podcast basis
+- Forward 30s back 10s
   
